@@ -1,4 +1,4 @@
-## Hey ✌️🤠️
+## Howdy ✌️🤠️
 
 <!--
 **RickLiu1203/RickLiu1203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
